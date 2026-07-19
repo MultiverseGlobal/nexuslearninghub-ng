@@ -21,10 +21,10 @@ export const Route = createFileRoute("/team")({
 });
 
 const team = [
-  { name: "Mr Dipo Abgoola", role: "Director, Projects", img: dipoUrl },
-  { name: "Kaspa Abah, Ph.D", role: "Lead Technical Consultant", img: kaspaUrl },
-  { name: "Mus'ab Ibrahim", role: "Director, Research and Strategy", img: musabUrl },
-  { name: "Barr. Greenwill Chinedum Kanu", role: "Chief Legal Adviser", img: greenwillUrl },
+  { name: "Kaspa Abah, Ph.D", role: "Lead Project Manager", img: kaspaUrl },
+  { name: "Mr Dipo Abgoola", role: "Logistics and Protocol Manager", img: dipoUrl },
+  { name: "Barr. Greenwill Chinedum Kanu", role: "Chief Legal Adviser and Documentation", img: greenwillUrl },
+  { name: "Mus'ab Ibrahim", role: "Finance and Administrative Manager", img: musabUrl },
 ];
 
 const associates = [
