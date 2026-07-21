@@ -22,7 +22,7 @@ export const Route = createFileRoute("/team")({
 
 const team = [
   { name: "Kaspa Abah, Ph.D", role: "Lead Project Manager", img: kaspaUrl },
-  { name: "Mr Dipo Abgoola", role: "Logistics and Protocol Manager", img: dipoUrl },
+  { name: "Agboola Oladipo Moses", role: "Logistics and Protocol Manager", img: dipoUrl },
   { name: "Barr. Greenwill Chinedum Kanu", role: "Chief Legal Adviser and Documentation", img: greenwillUrl },
   { name: "Mus'ab Ibrahim", role: "Finance and Administrative Manager", img: musabUrl },
 ];
